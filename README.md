@@ -5,7 +5,7 @@
   <p><strong>Full-Stack Developer & Tech Explorer</strong></p>
   <p>Building modern web apps, cloud vaults, and developer tools.</p>
 
-  <a href="https://baralaayush.github.io/newportfolio/">
+  <a href="https://baralaayush.com.np">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/baralaayush">
